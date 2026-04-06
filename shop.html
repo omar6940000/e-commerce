@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Men's Fashion | ELEGANTE</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- noUiSlider for Price Range -->
+    <link href="https://cdn.jsdelivr.net/npm/nouislider@15.7.1/dist/nouislider.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/nav.css">
+    <style></style>
+</head>
+<body>
+
+
+    <!-- ============================================
+         QUICK VIEW MODAL
+    ============================================ -->
+    <div class="quick-view-modal" id="quickViewModal">
+        <div class="quick-view-content">
+            <div class="quick-view-close" id="quickViewClose">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="quick-view-image">
+                <img src="" alt="Product" id="quickViewImage">
+            </div>
+            <div class="quick-view-info">
+                <p class="quick-view-brand" id="quickViewBrand">Elegante</p>
+                <h2 class="quick-view-title" id="quickViewTitle">Product Name</h2>
+                <div class="quick-view-price">
+                    <span class="current" id="quickViewPrice">$299.00</span>
+                    <span class="old" id="quickViewOldPrice">$399.00</span>
+                </div>
+                <p class="quick-view-description" id="quickViewDescription">
+                    Premium quality menswear crafted with attention to detail. Made from the finest materials for ultimate comfort and style.
+                </p>
+                <div class="quick-view-sizes">
+                    <h4>Select Size:</h4>
+                    <div class="size-grid">
+                        <div class="size-option">
+                            <input type="radio" name="qv-size" id="qv-s" value="S">
+                            <label for="qv-s">S</label>
+                        </div>
+                        <div class="size-option">
+                            <input type="radio" name="qv-size" id="qv-m" value="M" checked>
+                            <label for="qv-m">M</label>
+                        </div>
+                        <div class="size-option">
+                            <input type="radio" name="qv-size" id="qv-l" value="L">
+                            <label for="qv-l">L</label>
+                        </div>
+                        <div class="size-option">
+                            <input type="radio" name="qv-size" id="qv-xl" value="XL">
+                            <label for="qv-xl">XL</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="quick-view-quantity">
+                    <h4>Quantity:</h4>
+                    <div class="quantity-control">
+                        <button class="quantity-btn" id="qtyMinus"><i class="fas fa-minus"></i></button>
+                        <input type="number" class="quantity-input" value="1" min="1" id="qtyInput">
+                        <button class="quantity-btn" id="qtyPlus"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+                <div class="quick-view-buttons">
+                    <button class="add-to-cart">Add to Cart</button>
+                    <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">ELEGANTE</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div>
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-close" id="searchClose">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="search-modal-content">
+            <input type="text" class="search-modal-input" placeholder="Search for products...">
+        </div>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="#"><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</a>
+                    <a href="#"><i class="fas fa-envelope"></i> contact@elegante.com</a>
+                </div>
+                <div class="top-bar-center">
+                    <span>FREE WORLDWIDE SHIPPING ON ORDERS OVER $150</span>
+                </div>
+                <div class="top-bar-right">
+                    <select>
+                        <option>USD $</option>
+                        <option>EUR €</option>
+                        <option>GBP £</option>
+                    </select>
+                    <select>
+                        <option>English</option>
+                        <option>Français</option>
+                        <option>Deutsch</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar-main" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">ELEGANT<span>E</span></a>
+            
+            <div class="main-nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Clothing <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Tops</h4>
+                                <ul>
+                                    <li><a href="shop.html">T-Shirts</a></li>
+                                    <li><a href="shop.html">Polo Shirts</a></li>
+                                    <li><a href="shop.html">Shirts</a></li>
+                                    <li><a href="shop.html">Hoodies</a></li>
+                                    <li><a href="shop.html">Sweaters</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Outerwear</h4>
+                                <ul>
+                                    <li><a href="shop.html">Jackets</a></li>
+                                    <li><a href="shop.html">Coats</a></li>
+                                    <li><a href="shop.html">Blazers</a></li>
+                                    <li><a href="shop.html">Leather Jackets</a></li>
+                                    <li><a href="shop.html">Parkas</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Bottoms</h4>
+                                <ul>
+                                    <li><a href="shop.html">Jeans</a></li>
+                                    <li><a href="shop.html">Trousers</a></li>
+                                    <li><a href="shop.html">Chinos</a></li>
+                                    <li><a href="shop.html">Shorts</a></li>
+                                    <li><a href="shop.html">Joggers</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-featured">
+                                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=500&fit=crop" alt="Featured">
+                                <div class="mega-menu-featured-content">
+                                    <span>New Season</span>
+                                    <h5>Spring Collection</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Suits <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu-simple">
+                            <ul>
+                                <li><a href="shop.html">Two-Piece Suits</a></li>
+                                <li><a href="shop.html">Three-Piece Suits</a></li>
+                                <li><a href="shop.html">Tuxedos</a></li>
+                                <li><a href="shop.html">Blazers</a></li>
+                                <li><a href="shop.html">Suit Separates</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="shop.html" class="nav-link">Accessories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Watches</h4>
+                                <ul>
+                                    <li><a href="shop.html">Luxury Watches</a></li>
+                                    <li><a href="shop.html">Sport Watches</a></li>
+                                    <li><a href="shop.html">Smart Watches</a></li>
+                                    <li><a href="shop.html">Classic Watches</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Leather Goods</h4>
+                                <ul>
+                                    <li><a href="shop.html">Belts</a></li>
+                                    <li><a href="shop.html">Wallets</a></li>
+                                    <li><a href="shop.html">Bags</a></li>
+                                    <li><a href="shop.html">Briefcases</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Other</h4>
+                                <ul>
+                                    <li><a href="shop.html">Caps & Hats</a></li>
+                                    <li><a href="shop.html">Sunglasses</a></li>
+                                    <li><a href="shop.html">Ties & Bowties</a></li>
+                                    <li><a href="shop.html">Scarves</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-featured">
+                                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=400&h=500&fit=crop" alt="Featured">
+                                <div class="mega-menu-featured-content">
+                                    <span>Luxury</span>
+                                    <h5>Premium Accessories</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Shoes <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu-simple">
+                            <ul>
+                                <li><a href="#">Sneakers</a></li>
+                                <li><a href="#">Formal Shoes</a></li>
+                                <li><a href="#">Boots</a></li>
+                                <li><a href="#">Loafers</a></li>
+                                <li><a href="#">Sandals</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link" style="color: #c0392b;">Sale</a>
+
+                        <li class="nav-item" style="margin-left: 10px;">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <a href="register.html"><div class="nav-icon">
+                    <i class="fas fa-user"></i>
+                </div></a>
+                <div class="nav-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="nav-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">2</span>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- <div class="mobile-overlay" id="mobileOverlay"></div> -->
+    <!-- ============================================
+         PAGE HEADER
+    ============================================ -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <nav class="breadcrumb-nav">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span id="currentCategory">Shop All</span>
+                </nav>
+                <h1 class="page-title" id="pageTitle">Men's Collection</h1>
+                <p class="page-subtitle">Discover premium menswear crafted for the modern gentleman</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SHOP SECTION
+    ============================================ -->
+    <section class="shop-section">
+        <div class="shop-container">
+            <!-- Mobile Filter Toggle -->
+            <button class="mobile-filter-toggle" id="mobileFilterToggle">
+                <i class="fas fa-sliders-h"></i> Filter Products
+            </button>
+
+            <!-- ============================================
+                 SIDEBAR FILTERS
+            ============================================ -->
+            <aside class="shop-sidebar" id="shopSidebar">
+                <div class="sidebar-close">
+                    <h3>Filters</h3>
+                    <button id="sidebarClose"><i class="fas fa-times"></i></button>
+                </div>
+
+                <!-- Category Filter -->
+                <div class="filter-section">
+                    <h4 class="filter-title">Category <i class="fas fa-chevron-up"></i></h4>
+                    <div class="filter-content">
+                        <ul class="category-list" id="categoryFilter">
+                            <li><a href="#" data-category="all" class="active">All Products <span class="category-count">120</span></a></li>
+                            <li><a href="#" data-category="t-shirts">T-Shirts <span class="category-count">24</span></a></li>
+                            <li><a href="#" data-category="shirts">Shirts <span class="category-count">18</span></a></li>
+                            <li><a href="#" data-category="hoodies">Hoodies <span class="category-count">15</span></a></li>
+                            <li><a href="#" data-category="suits">Suits <span class="category-count">12</span></a></li>
+                            <li><a href="#" data-category="jackets">Jackets <span class="category-count">20</span></a></li>
+                            <li><a href="#" data-category="jeans">Jeans <span class="category-count">16</span></a></li>
+                            <li><a href="#" data-category="accessories">Accessories <span class="category-count">22</span></a></li>
+                            <li><a href="#" data-category="shoes">Shoes <span class="category-count">18</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Size Filter -->
+                <div class="filter-section">
+                    <h4 class="filter-title">Size <i class="fas fa-chevron-up"></i></h4>
+                    <div class="filter-content">
+                        <div class="size-grid" id="sizeFilter">
+                            <div class="size-option">
+                                <input type="checkbox" id="size-xs" value="XS">
+                                <label for="size-xs">XS</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-s" value="S">
+                                <label for="size-s">S</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-m" value="M">
+                                <label for="size-m">M</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-l" value="L">
+                                <label for="size-l">L</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-xl" value="XL">
+                                <label for="size-xl">XL</label>
+                            </div>
+                            <div class="size-option">
+                                <input type="checkbox" id="size-xxl" value="XXL">
+                                <label for="size-xxl">XXL</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Color Filter -->
+                <div class="filter-section">
+                    <h4 class="filter-title">Color <i class="fas fa-chevron-up"></i></h4>
+                    <div class="filter-content">
+                        <div class="color-list" id="colorFilter">
+                            <label class="color-option">
+                                <input type="checkbox" value="black">
+                                <span class="color-dot" style="background: #000000;"></span>
+                                <span class="color-name">Black</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="white">
+                                <span class="color-dot" style="background: #ffffff; border-color: #ccc;"></span>
+                                <span class="color-name">White</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="navy">
+                                <span class="color-dot" style="background: #1a365d;"></span>
+                                <span class="color-name">Navy Blue</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="gray">
+                                <span class="color-dot" style="background: #6b7280;"></span>
+                                <span class="color-name">Gray</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="brown">
+                                <span class="color-dot" style="background: #78350f;"></span>
+                                <span class="color-name">Brown</span>
+                            </label>
+                            <label class="color-option">
+                                <input type="checkbox" value="beige">
+                                <span class="color-dot" style="background: #d4a373;"></span>
+                                <span class="color-name">Beige</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Price Range Filter -->
+                <div class="filter-section">
+                    <h4 class="filter-title">Price Range <i class="fas fa-chevron-up"></i></h4>
+                    <div class="filter-content">
+                        <div class="price-range-wrapper">
+                            <div id="priceSlider"></div>
+                            <div class="price-inputs">
+                                <div class="price-input-group">
+                                    <label>Min</label>
+                                    <input type="text" id="priceMin" value="$0">
+                                </div>
+                                <div class="price-input-group">
+                                    <label>Max</label>
+                                    <input type="text" id="priceMax" value="$1000">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brand Filter -->
+                <div class="filter-section">
+                    <h4 class="filter-title">Brand <i class="fas fa-chevron-up"></i></h4>
+                    <div class="filter-content">
+                        <div class="brand-list" id="brandFilter">
+                            <label class="brand-option">
+                                <input type="checkbox" value="elegante">
+                                <span>Elegante</span>
+                            </label>
+                            <label class="brand-option">
+                                <input type="checkbox" value="premium">
+                                <span>Premium Line</span>
+                            </label>
+                            <label class="brand-option">
+                                <input type="checkbox" value="urban">
+                                <span>Urban Style</span>
+                            </label>
+                            <label class="brand-option">
+                                <input type="checkbox" value="classic">
+                                <span>Classic Wear</span>
+                            </label>
+                            <label class="brand-option">
+                                <input type="checkbox" value="sport">
+                                <span>Sport Elite</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Clear Filters -->
+                <button class="clear-filters" id="clearFilters">
+                    <i class="fas fa-times"></i> Clear All Filters
+                </button>
+            </aside>
+
+            <!-- ============================================
+                 PRODUCTS MAIN AREA
+            ============================================ -->
+            <main class="shop-main">
+                <!-- Toolbar -->
+                <div class="shop-toolbar">
+                    <p class="results-count">Showing <strong id="resultsCount">1-12</strong> of <strong id="totalProducts">48</strong> products</p>
+                    <div class="toolbar-right">
+                        <div class="view-options">
+                            <button class="view-btn active" data-view="grid" title="Grid View">
+                                <i class="fas fa-th"></i>
+                            </button>
+                            <button class="view-btn" data-view="list" title="List View">
+                                <i class="fas fa-list"></i>
+                            </button>
+                        </div>
+                        <div class="sort-dropdown">
+                            <select class="sort-select" id="sortSelect">
+                                <option value="newest">Sort by: Newest</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="popular">Most Popular</option>
+                                <option value="rating">Best Rating</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Products will be loaded here by JavaScript -->
+                </div>
+
+                <!-- Empty State -->
+                <div class="empty-state" id="emptyState" style="display: none;">
+                    <div class="empty-state-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>No Products Found</h3>
+                    <p>We couldn't find any products matching your filters. Try adjusting your search criteria.</p>
+                    <button class="empty-state-btn" id="resetFilters">Reset All Filters</button>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination-wrapper" id="pagination">
+                    <button class="page-btn" id="prevPage"><i class="fas fa-chevron-left"></i></button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <span class="page-dots">...</span>
+                    <button class="page-btn">8</button>
+                    <button class="page-btn" id="nextPage"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+                <!-- Load More (Alternative to Pagination) -->
+                <div class="load-more-wrapper" id="loadMoreWrapper" style="display: none;">
+                    <button class="load-more-btn" id="loadMoreBtn">
+                        <span class="spinner"></span>
+                        Load More Products
+                    </button>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">ELEGANT<span>E</span></div>
+                    <p class="footer-description">Elegante is a premium men's fashion brand dedicated to providing high-quality, sophisticated clothing for the modern gentleman. Our commitment to excellence is reflected in every stitch.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Clothing</a></li>
+                        <li><a href="shop.html">Suits</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                        <li><a href="shop.html">Shoes</a></li>
+                        <li><a href="shop.html">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Craftsmanship</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html#faqAccordion">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i><span>123 Fashion Avenue<br>New York, NY 10001</span></li>
+                        <li><i class="fas fa-phone"></i><span>+1 (555) 123-4567</span></li>
+                        <li><i class="fas fa-envelope"></i><span>contact@elegante.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon - Fri: 9AM - 6PM EST</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2024 Elegante. All Rights Reserved.</p>
+                <div class="footer-payments">
+                    <i class="fab fa-cc-visa payment-icon"></i>
+                    <i class="fab fa-cc-mastercard payment-icon"></i>
+                    <i class="fab fa-cc-amex payment-icon"></i>
+                    <i class="fab fa-cc-paypal payment-icon"></i>
+                    <i class="fab fa-cc-apple-pay payment-icon"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         BACK TO TOP BUTTON
+    ============================================ -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================
+         SCRIPTS
+    ============================================ -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/nouislider@15.7.1/dist/nouislider.min.js"></script>
+
+    <script src="js/shop.js"></script>
+</body>
+</html>

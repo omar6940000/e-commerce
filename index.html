@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEGANTE | Premium Men's Fashion</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+        <link rel="stylesheet" href="css/nav.css">
+
+    <style></style>
+</head>
+<body>
+        <!-- Preloader -->
+    <!-- <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">ELEGANTE</div>
+            <div class="loader-bar"></div>
+        </div>
+    </div> -->
+
+    <!-- Search Modal -->
+    <div class="search-modal" id="searchModal">
+        <div class="search-modal-close" id="searchClose">
+            <i class="fas fa-times"></i>
+        </div>
+        <div class="search-modal-content">
+            <input type="text" class="search-modal-input" placeholder="Search for products...">
+        </div>
+    </div>
+
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="top-bar-left">
+                    <a href="#"><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</a>
+                    <a href="#"><i class="fas fa-envelope"></i> contact@elegante.com</a>
+                </div>
+                <div class="top-bar-center">
+                    <span>FREE WORLDWIDE SHIPPING ON ORDERS OVER $150</span>
+                </div>
+                <div class="top-bar-right">
+                    <select>
+                        <option>USD $</option>
+                        <option>EUR €</option>
+                        <option>GBP £</option>
+                    </select>
+                    <select>
+                        <option>English</option>
+                        <option>Français</option>
+                        <option>Deutsch</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar-main" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">ELEGANT<span>E</span></a>
+            
+            <div class="main-nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link">Shop</a>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Clothing <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Tops</h4>
+                                <ul>
+                                    <li><a href="shop.html">T-Shirts</a></li>
+                                    <li><a href="shop.html">Polo Shirts</a></li>
+                                    <li><a href="shop.html">Shirts</a></li>
+                                    <li><a href="shop.html">Hoodies</a></li>
+                                    <li><a href="shop.html">Sweaters</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Outerwear</h4>
+                                <ul>
+                                    <li><a href="shop.html">Jackets</a></li>
+                                    <li><a href="shop.html">Coats</a></li>
+                                    <li><a href="shop.html">Blazers</a></li>
+                                    <li><a href="shop.html">Leather Jackets</a></li>
+                                    <li><a href="shop.html">Parkas</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Bottoms</h4>
+                                <ul>
+                                    <li><a href="shop.html">Jeans</a></li>
+                                    <li><a href="shop.html">Trousers</a></li>
+                                    <li><a href="shop.html">Chinos</a></li>
+                                    <li><a href="shop.html">Shorts</a></li>
+                                    <li><a href="shop.html">Joggers</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-featured">
+                                <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=500&fit=crop" alt="Featured">
+                                <div class="mega-menu-featured-content">
+                                    <span>New Season</span>
+                                    <h5>Spring Collection</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Suits <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu-simple">
+                            <ul>
+                                <li><a href="shop.html">Two-Piece Suits</a></li>
+                                <li><a href="shop.html">Three-Piece Suits</a></li>
+                                <li><a href="shop.html">Tuxedos</a></li>
+                                <li><a href="shop.html">Blazers</a></li>
+                                <li><a href="shop.html">Suit Separates</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="shop.html" class="nav-link">Accessories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-column">
+                                <h4>Watches</h4>
+                                <ul>
+                                    <li><a href="shop.html">Luxury Watches</a></li>
+                                    <li><a href="shop.html">Sport Watches</a></li>
+                                    <li><a href="shop.html">Smart Watches</a></li>
+                                    <li><a href="shop.html">Classic Watches</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Leather Goods</h4>
+                                <ul>
+                                    <li><a href="shop.html">Belts</a></li>
+                                    <li><a href="shop.html">Wallets</a></li>
+                                    <li><a href="shop.html">Bags</a></li>
+                                    <li><a href="shop.html">Briefcases</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-column">
+                                <h4>Other</h4>
+                                <ul>
+                                    <li><a href="shop.html">Caps & Hats</a></li>
+                                    <li><a href="shop.html">Sunglasses</a></li>
+                                    <li><a href="shop.html">Ties & Bowties</a></li>
+                                    <li><a href="shop.html">Scarves</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-featured">
+                                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=400&h=500&fit=crop" alt="Featured">
+                                <div class="mega-menu-featured-content">
+                                    <span>Luxury</span>
+                                    <h5>Premium Accessories</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Shoes <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu-simple">
+                            <ul>
+                                <li><a href="#">Sneakers</a></li>
+                                <li><a href="#">Formal Shoes</a></li>
+                                <li><a href="#">Boots</a></li>
+                                <li><a href="#">Loafers</a></li>
+                                <li><a href="#">Sandals</a></li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="shop.html" class="nav-link" style="color: #c0392b;">Sale</a>
+
+                        <li class="nav-item" style="margin-left: 10px;">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <a href="register.html"><div class="nav-icon">
+                    <i class="fas fa-user"></i>
+                </div></a>
+                <div class="nav-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="nav-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge">2</span>
+                </div>
+                <div class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- <div class="mobile-overlay" id="mobileOverlay"></div> -->
+
+    <!-- ============================================
+         HERO SECTION
+    ============================================ -->
+    <section class="hero-section">
+        <div class="swiper hero-swiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1920&h=1080&fit=crop')"></div>
+                        <div class="hero-slide-overlay"></div>
+                        <div class="hero-content">
+                            <p class="hero-subtitle">New Collection 2024</p>
+                            <h1 class="hero-title">Redefine Men's Style</h1>
+                            <p class="hero-description">Discover our latest collection of premium menswear, crafted with precision and designed for the modern gentleman.</p>
+                            <div class="hero-buttons">
+                                <a href="shop.html" class="btn-primary-custom">Shop Now</a>
+                                <a href="shop.html" class="btn-outline-custom">Explore Collection</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=1920&h=1080&fit=crop')"></div>
+                        <div class="hero-slide-overlay"></div>
+                        <div class="hero-content">
+                            <p class="hero-subtitle">Premium Tailoring</p>
+                            <h1 class="hero-title">Suits That Define Power</h1>
+                            <p class="hero-description">Experience the art of bespoke tailoring with our exclusive range of premium suits and formal wear.</p>
+                            <div class="hero-buttons">
+                                <a href="shop.html" class="btn-primary-custom">View Suits</a>
+                                <a href="shop.html" class="btn-outline-custom">Book Appointment</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="hero-slide">
+                        <div class="hero-slide-bg" style="background-image: url('https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=1920&h=1080&fit=crop')"></div>
+                        <div class="hero-slide-overlay"></div>
+                        <div class="hero-content">
+                            <p class="hero-subtitle">Limited Edition</p>
+                            <h1 class="hero-title">Casual Elegance Redefined</h1>
+                            <p class="hero-description">Elevate your everyday look with our carefully curated selection of casual luxury pieces.</p>
+                            <div class="hero-buttons">
+                                <a href="shop.html" class="btn-primary-custom">Shop Casual</a>
+                                <a href="shop.html" class="btn-outline-custom">View Lookbook</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-pagination"></div>
+        <div class="hero-navigation">
+            <button class="hero-nav-btn hero-prev"><i class="fas fa-arrow-left"></i></button>
+            <button class="hero-nav-btn hero-next"><i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CATEGORIES SECTION
+    ============================================ -->
+    <section class="categories-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <p class="section-subtitle">Explore</p>
+                <h2 class="section-title">Shop by Category</h2>
+            </div>
+            <div class="category-grid">
+                <div class="category-card large" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=800&h=1000&fit=crop" alt="Suits" class="category-card-image">
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-content">
+                        <p class="category-card-subtitle">Premium Collection</p>
+                        <h3 class="category-card-title">Suits & Blazers</h3>
+                        <a href="#" class="shop-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&h=700&fit=crop" alt="Shirts" class="category-card-image">
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-content">
+                        <p class="category-card-subtitle">Essential</p>
+                        <h3 class="category-card-title">Shirts</h3>
+                        <a href="#" class="shop-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=700&fit=crop" alt="Jeans" class="category-card-image">
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-content">
+                        <p class="category-card-subtitle">Denim</p>
+                        <h3 class="category-card-title">Jeans</h3>
+                        <a href="#" class="shop-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=700&fit=crop" alt="Jackets" class="category-card-image">
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-content">
+                        <p class="category-card-subtitle">Outerwear</p>
+                        <h3 class="category-card-title">Jackets</h3>
+                        <a href="#" class="shop-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="category-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600&h=700&fit=crop" alt="Shoes" class="category-card-image">
+                    <div class="category-card-overlay"></div>
+                    <div class="category-card-content">
+                        <p class="category-card-subtitle">Footwear</p>
+                        <h3 class="category-card-title">Shoes</h3>
+                        <a href="#" class="shop-link">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURED PRODUCTS SECTION
+    ============================================ -->
+    <section class="products-section section-padding">
+        <div class="container">
+            <div class="products-header" data-aos="fade-up">
+                <div>
+                    <p class="section-subtitle">Curated Selection</p>
+                    <h2 class="section-title">Featured Products</h2>
+                </div>
+                <div class="products-filters">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">New Arrivals</button>
+                    <button class="filter-btn">Best Sellers</button>
+                    <button class="filter-btn">Trending</button>
+                </div>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge new">New</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Classic Navy Blue Suit</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$599.00</span>
+                            <span class="old-price">$799.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge trending">Trending</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Premium Cotton Shirt</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$129.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1544923246-77307dd628b5?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge sale">-30%</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Leather Bomber Jacket</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star empty"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$349.00</span>
+                            <span class="old-price">$499.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Slim Fit Denim Jeans</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$159.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge new">New</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Luxury Chronograph Watch</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$899.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1560243563-062bfc001d68?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Cashmere Wool Sweater</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star empty"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$249.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 7 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="700">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge sale">-20%</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Premium Leather Sneakers</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$199.00</span>
+                            <span class="old-price">$249.00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 8 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="800">
+                    <div class="product-card-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&h=650&fit=crop" alt="Product" class="hover-image">
+                        <div class="product-badges">
+                            <span class="product-badge trending">Trending</span>
+                        </div>
+                        <div class="product-actions">
+                            <button class="product-action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-eye"></i></button>
+                            <button class="product-action-btn"><i class="fas fa-sync-alt"></i></button>
+                        </div>
+                        <div class="product-quick-add">Quick Add to Cart</div>
+                    </div>
+                    <div class="product-card-info">
+                        <p class="product-brand">Elegante</p>
+                        <h3 class="product-name">Italian Leather Bag</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$449.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="shop.html" class="view-all-btn">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COLLECTIONS SECTION
+    ============================================ -->
+    <section class="collections-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <p class="section-subtitle">Seasonal</p>
+                <h2 class="section-title">Explore Collections</h2>
+            </div>
+            <div class="collections-grid">
+                <div class="collection-card" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&h=600&fit=crop" alt="Summer Collection" class="collection-card-image">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-content">
+                        <p class="collection-card-label">Spring / Summer 2024</p>
+                        <h3 class="collection-card-title">Summer Essentials</h3>
+                        <a href="#" class="collection-card-btn">Discover Now</a>
+                    </div>
+                </div>
+                <div class="collection-card" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=900&h=600&fit=crop" alt="Formal Collection" class="collection-card-image">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-content">
+                        <p class="collection-card-label">Business Attire</p>
+                        <h3 class="collection-card-title">Formal Collection</h3>
+                        <a href="#" class="collection-card-btn">Discover Now</a>
+                    </div>
+                </div>
+                <div class="collection-card" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=900&h=600&fit=crop" alt="Winter Collection" class="collection-card-image">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-content">
+                        <p class="collection-card-label">Fall / Winter</p>
+                        <h3 class="collection-card-title">Winter Warmth</h3>
+                        <a href="#" class="collection-card-btn">Discover Now</a>
+                    </div>
+                </div>
+                <div class="collection-card" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=900&h=600&fit=crop" alt="Casual Collection" class="collection-card-image">
+                    <div class="collection-card-overlay"></div>
+                    <div class="collection-card-content">
+                        <p class="collection-card-label">Everyday Style</p>
+                        <h3 class="collection-card-title">Casual Luxury</h3>
+                        <a href="#" class="collection-card-btn">Discover Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BEST SELLERS SECTION
+    ============================================ -->
+    <section class="bestsellers-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <p class="section-subtitle">Most Popular</p>
+                <h2 class="section-title">Best Sellers</h2>
+            </div>
+        </div>
+        <div class="swiper bestsellers-swiper" data-aos="fade-up">
+            <div class="swiper-wrapper">
+                <!-- Bestseller products -->
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-badges"><span class="product-badge trending">Best Seller</span></div>
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Executive Navy Suit</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$699.00</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Classic White Shirt</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$99.00</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Vintage Bomber</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$399.00</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Designer Jeans</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$179.00</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Prestige Watch</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$1,299.00</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="product-card">
+                        <div class="product-card-image">
+                            <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=500&h=650&fit=crop" alt="Product" class="main-image">
+                            <div class="product-quick-add">Quick Add to Cart</div>
+                        </div>
+                        <div class="product-card-info">
+                            <p class="product-brand">Elegante</p>
+                            <h3 class="product-name">Sport Sneakers</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <div class="product-price"><span class="current-price">$229.00</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination swiper-pagination-bestsellers"></div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         OFFERS SECTION
+    ============================================ -->
+    <section class="offers-section">
+        <div class="offers-overlay"></div>
+        <div class="offers-content" data-aos="zoom-in">
+            <p class="offers-label">Limited Time Only</p>
+            <h2 class="offers-title">End of Season Sale</h2>
+            <div class="offers-discount">UP TO 50% OFF</div>
+            <div class="countdown-wrapper">
+                <p class="countdown-label">Offer Ends In</p>
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="days">00</div>
+                        <div class="countdown-unit">Days</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours">00</div>
+                        <div class="countdown-unit">Hours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="minutes">00</div>
+                        <div class="countdown-unit">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds">00</div>
+                        <div class="countdown-unit">Seconds</div>
+                    </div>
+                </div>
+            </div>
+            <a href="shop.html" class="btn-primary-custom" style="background: var(--accent-color); border-color: var(--accent-color);">Shop Sale Now</a>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BRAND VALUES SECTION
+    ============================================ -->
+    <section class="values-section section-padding">
+        <div class="container">
+            <div class="values-grid">
+                <div class="value-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-icon"><i class="fas fa-globe"></i></div>
+                    <h4 class="value-title">Worldwide Shipping</h4>
+                    <p class="value-description">Free shipping on orders over $150. We deliver to over 100 countries worldwide.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-icon"><i class="fas fa-gem"></i></div>
+                    <h4 class="value-title">Premium Quality</h4>
+                    <p class="value-description">Crafted from the finest materials with meticulous attention to detail.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4 class="value-title">Secure Payment</h4>
+                    <p class="value-description">Your payment information is processed securely with SSL encryption.</p>
+                </div>
+                <div class="value-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="value-icon"><i class="fas fa-undo"></i></div>
+                    <h4 class="value-title">Easy Returns</h4>
+                    <p class="value-description">30-day hassle-free returns. Not satisfied? Get your money back.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS SECTION
+    ============================================ -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <p class="section-subtitle" style="color: var(--accent-color);">What They Say</p>
+                <h2 class="section-title" style="color: var(--white);">Customer Reviews</h2>
+            </div>
+            <div class="swiper testimonials-swiper" data-aos="fade-up">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"The quality of the suits from Elegante is unmatched. I've never felt more confident in a business meeting. The attention to detail is remarkable."</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                                <h5 class="testimonial-name">James Mitchell</h5>
+                                <p class="testimonial-role">Business Executive</p>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"I've been shopping at Elegante for years. Their casual collection is perfect for my lifestyle. Comfortable yet stylish for any occasion."</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                                <h5 class="testimonial-name">David Chen</h5>
+                                <p class="testimonial-role">Creative Director</p>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-quote">"Exceptional customer service and fast shipping. The leather jacket I ordered exceeded my expectations. Will definitely be ordering more!"</p>
+                            <div class="testimonial-author">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face" alt="Customer" class="testimonial-avatar">
+                                <h5 class="testimonial-name">Robert Williams</h5>
+                                <p class="testimonial-role">Entrepreneur</p>
+                                <div class="testimonial-rating">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination testimonials-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         INSTAGRAM SECTION
+    ============================================ -->
+    <section class="instagram-section section-padding">
+        <div class="container">
+            <div class="instagram-header" data-aos="fade-up">
+                <p class="section-subtitle">Follow Us</p>
+                <h2 class="section-title">Instagram Gallery</h2>
+                <a href="#" class="instagram-handle"><i class="fab fa-instagram"></i> @elegante_fashion</a>
+            </div>
+        </div>
+        <div class="instagram-grid" data-aos="fade-up">
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1617137984095-74e4e5e3613f?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=400&h=400&fit=crop" alt="Instagram">
+                <div class="instagram-item-overlay"><i class="fab fa-instagram"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         NEWSLETTER SECTION
+    ============================================ -->
+    <section class="newsletter-section section-padding">
+        <div class="container">
+            <div class="newsletter-content" data-aos="fade-up">
+                <p class="section-subtitle">Stay Updated</p>
+                <h2 class="section-title">Subscribe to Our Newsletter</h2>
+                <p class="text-muted">Be the first to know about new collections, exclusive offers, and styling tips.</p>
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+                <p class="newsletter-note">By subscribing, you agree to our Privacy Policy and consent to receive updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">ELEGANT<span>E</span></div>
+                    <p class="footer-description">Elegante is a premium men's fashion brand dedicated to providing high-quality, sophisticated clothing for the modern gentleman. Our commitment to excellence is reflected in every stitch.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Clothing</a></li>
+                        <li><a href="shop.html">Suits</a></li>
+                        <li><a href="shop.html">Accessories</a></li>
+                        <li><a href="shop.html">Shoes</a></li>
+                        <li><a href="shop.html">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Craftsmanship</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i><span>123 Fashion Avenue<br>New York, NY 10001</span></li>
+                        <li><i class="fas fa-phone"></i><span>+1 (555) 123-4567</span></li>
+                        <li><i class="fas fa-envelope"></i><span>contact@elegante.com</span></li>
+                        <li><i class="fas fa-clock"></i><span>Mon - Fri: 9AM - 6PM EST</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2024 Elegante. All Rights Reserved. Designed with <i class="fas fa-heart" style="color: var(--accent-color);"></i></p>
+                <div class="footer-payments">
+                    <i class="fab fa-cc-visa payment-icon"></i>
+                    <i class="fab fa-cc-mastercard payment-icon"></i>
+                    <i class="fab fa-cc-amex payment-icon"></i>
+                    <i class="fab fa-cc-paypal payment-icon"></i>
+                    <i class="fab fa-cc-apple-pay payment-icon"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         BACK TO TOP BUTTON
+    ============================================ -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================
+         SCRIPTS
+    ============================================ -->
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
